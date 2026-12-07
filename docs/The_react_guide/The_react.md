@@ -231,8 +231,12 @@ Công nghệ mới đồng nghĩa với việc khó tuyển người, và lập 
 
 Cơ hội nghề nghiệp sáng láng, lộ trình học sẵn có, tài liệu chất lượng, bạn còn chờ đợi gì nữa mà bạn không bắt đầu sự nghiệp của mình với React Native? Thời gian đang trôi đi và nếu không xuất phát từ hôm nay, lợi thế “người tiên phong” của các bạn sẽ mất rất nhanh vào tay những người trẻ tuổi hơn biết chớp thời cơ đấy.
 
-Tham khảo:
+Nguồn tham khảo:
+
 https://techmaster.vn/posts/35099/tong-quan-ve-react-native.
+
 https://mindx.edu.vn/blog/post/nen-hoc-react-native-ngay-neu-la-lap-trinh-vien-di-dong.
+
 https://viblo.asia/p/react-native-hoat-dong-nhu-the-nao-aWj53OO856m.
+
 https://techmaster.vn/posts/35099/tong-quan-ve-react-native.
