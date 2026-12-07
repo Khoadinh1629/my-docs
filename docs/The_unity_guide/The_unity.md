@@ -1,8 +1,11 @@
 # Đam mê làm game? Hãy đến với lập trình Unity
 *Description:* Bạn có niềm đam mê trở thành lập trình viên game chuyên nghiệp? Bạn đang băn khoăn không biết nên đến với nền tảng nào để bắt đầu hành trình của mình? Hãy đến với lập trình game trên Unity – Engine phổ biến nhất trong thế giới game và mang đến cơ hội nghề nghiệp ngoài sức tưởng tượng.
-<p align="center">
-  <img src="./Picture1.png" alt="Picture 1" >
-</p>
+
+<div align="center">
+
+  ![Picture 1](./Picture1.png) 
+
+</div>
 
 ## Lập trình Unity là gì?
 ### Sơ lược về Unity
@@ -15,10 +18,13 @@ Unity hỗ trợ đồ họa 2D và 3D, được lập trình bằng 3 ngôn ng�
 
 Tại sao Unity được thiết kế để phát triển game bằng cách kéo thả mà chúng ta còn phải biết lập trình trên đó nữa? Câu trả lời nằm ở hạn chế của phần kéo thả đó. Mình lấy 1 ví dụ dễ hiểu như sau:
 
-<figure align="center">
-  <img src="./Picture2.png" alt="Picture 2" >
-  <figcaption>Trò chơi Planes, sản phẩm của một sinh viên.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 2](./Picture2.png) 
+
+  *Trò chơi Planes, sản phẩm của một sinh viên.*
+
+</div>
 
 Đây là trò chơi bắn máy bay đơn giản. Ngoài việc kéo thả các giao diện nút bấm cho main menu, đặt nhân vật, khung nền... vào khung hiển thị có thể thực hiện bằng cách drag and drop. Nhiều hiệu ứng động lặp đi lặp lại như bầu trời của nền sẽ đi lùi liên tục để tạo hiệu ứng máy bay đang di chuyển tới, đạn bắn, vụ nổ..., bạn không thể cứ pick 1 đối tượng rồi thả liên tục lên trên đó hoặc canh chỉnh bằng tay mãi được. Đó là những hiệu ứng tự động, và để tự động, cách duy nhất là bạn phải lập trình.
 Và để lập trình được với Unity, những điều kiện tiên quyết bạn phải có là:
@@ -50,15 +56,18 @@ Ngoài ra như mình nói, Unity có hai loại engine hỗ trợ 2D và 3D. B�
 ## Lập trình Unity 2D
 ### Công cụ cần cho lập trình Unity 2D
 Trước hết, để lập trình Unity 2D thì bạn phải tải Unity 2D đã. Download và cài đặt cả 2 Engine 2D và 3D tích hợp trong 1 software tại đường dẫn:
+
 http://unity3d.com/unity/download
+
 Kế đến là công cụ soạn thảo. Unity đã tích hợp một editor và IDE có tên là MonoDevelop để bạn soạn thảo. Để mở các file source của bạn, hãy click đúp vào chúng trong Project của bạn. Khi bạn tạo mới hay thay đổi hãy save lại và nó sẽ tự động biên dịch, các error hoặc warning sẽ được tìm thấy nếu có và sẽ được liệt kê trong unity (trong tag Console). Error có màu đỏ và warning là màu vàng.
 
-<figure align="center">
-  <img src="./Picture3.png" alt="Picture 3" >
-  <figcaption>Giao diện ứng dụng MonoDevelop: 
-1 MonoDevelop project browser – 2 Cửa sổ Class outline – 3 Cửa sổ Editor.
-</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 3](./Picture3.png) 
+
+  *Giao diện ứng dụng MonoDevelop: 1 MonoDevelop project browser – 2 Cửa sổ Class outline – 3 Cửa sổ Editor.
+
+</div>
 
 Mặc định Unity đã tạo giúp bạn những lệnh sau:
 -	MonoBehaviour class: Đây là class cho script của bạn tên class cũng là tên script bạn đặt.
@@ -70,35 +79,45 @@ Mình sẽ lấy ví dụ tạo hiệu ứng dịch chuyển hình nền tự đ
 
 Bước thứ nhất là tạo Object. Để đỡ mất thời gian, mình mượn luôn bộ Assets của bạn đó bao gồm tất tần tật âm thanh, hình ảnh dùng cho game, các object như: máy bay lục, máy bay xanh dương, thiên thách, bầu trời, vụ nổ... Các bạn tải về ở đây, sau đó tạo các thư mục lưu trữ, copy chúng vào như hình nhé.
 
-<p align="center">
-  <img src="./Picture4.png" alt="Picture 4" >
-</p>
+<div align="center">
+
+  ![Picture 4](./Picture4.png) 
+
+</div>
 
 Hiệu ứng scrolling background chỉ dùng đến object là ảnh bầu trời vũ trụ có tên là Gameplay BG lưu trữ trong thư mục Assets/Sprite.
 
-<p align="center">
-  <img src="./Picture5.png" alt="Picture 5" >
-</p>
+<div align="center">
+
+  ![Picture 5](./Picture5.png) 
+
+</div>
 
 Nếu chỉ drag and drop vào khung hình thì ảnh bầu trời này luôn đứng yên. Để tạo hiệu ứng scroll liên tục từ trên xuống dưới, mình sẽ dùng 1 Object 3D là quad để dán ảnh bầu trời này lên, sau đó lập trình để quad này xoay với tốc độ nhất định từ trên xuống sẽ thành hiệu ứng scrolling background.
 
 Nhấp chọn GameObject -> 3D Object -> Quad.
 
-<p align="center">
-  <img src="./Picture6.png" alt="Picture 6" >
-</p>
+<div align="center">
+
+  ![Picture 6](./Picture6.png) 
+
+</div>
 
 Thế là bạn đã tạo 1 Object 3D là quad.
 
 Sau đó ta “tô màu” khối cầu này bằng hình bầu trời nhé. Vào thư mục Assets -> tạo thư mục Materials -> Vảo thư mục Materials -> Chuột phải -> Create -> Material.
 
-<p align="center">
-  <img src="./Picture7.png" alt="Picture 7" >
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./Picture8.png" alt="Picture 8" >
-</p>
+  ![Picture 7](./Picture7.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 8](./Picture8.png) 
+
+</div>
 
 
 
@@ -106,27 +125,37 @@ Một vài tinh chỉnh sơ bộ ở cửa sổ Inspector:
 
 Bạn drag file Background vừa tạo drop vào khung Element như hình để apply Material của quad vào Components.
 
-<p align="center">
-  <img src="./Picture9.png" alt="Picture 9" >
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./Picture10.png" alt="Picture 10" >
-</p>
+  ![Picture 9](./Picture9.png) 
 
-<p align="center">
-  <img src="./Picture11.png" alt="Picture 11" >
-</p>
+</div>
 
-<p align="center">
-  <img src="./Picture12.png" alt="Picture 12" >
-</p>
+<div align="center">
+
+  ![Picture 10](./Picture10.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 11](./Picture11.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 12](./Picture12.png) 
+  
+</div>
 
 Tạo một project gọi là BackGroundQuad:
 
-<p align="center">
-  <img src="./Picture14.png" alt="Picture 14" >
-</p>
+<div align="center">
+
+  ![Picture 14](./Picture14.png) 
+
+</div>
 
 Các bạn nhìn xuống cửa sổ *Hierachy* vào lại thư mục Materials và chọn thiết bị sẽ triển khai. Tùy dự án này sẽ chạy ở đâu, nếu trên điện thoại bạn làm như thế này.
 
@@ -135,35 +164,47 @@ Bấm vào New texture (ô vuông đen to bên góc phải đấy), bạn sẽ t
 
 Bước tạo Object đã hoàn tất.
 
-<p align="center">
-  <img src="./Picture15.png" alt="Picture 15" >
-</p>
+<div align="center">
+
+  ![Picture 15](./Picture15.png) 
+
+</div>
 
 Giờ là bước quan trọng nhất: lập trình. Bạn vào thư mục Assets 🡪 Script 🡪 Tạo 1 thư mục con tên BG. Đây sẽ là thư mục lưu file lập trình. Trong thư mục BG tạo script sau: BGScaler được viết bằng C#. 
 
-<p align="center">
-  <img src="./Picture16.png" alt="Picture 16" >
-</p>
+<div align="center">
+
+  ![Picture 16](./Picture16.png) 
+
+</div>
 
 Drag file vừa tạo drop vào cửa sổ Inspector.
 
-<p align="center">
-  <img src="./Picture17.png" alt="Picture 17" >
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./Picture18.png" alt="Picture 18" >
-</p>
+  ![Picture 17](./Picture17.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 18](./Picture18.png) 
+
+</div>
 
 Bạn nhấp vào file sẽ thấy được giao diện viết code Monodevelope. Nhập lệnh giống như trong hình vào nhé:
 
-<p align="center">
-  <img src="./Picture19.png" alt="Picture 19" >
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./Picture20.png" alt="Picture 20" >
-</p>
+  ![Picture 19](./Picture19.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 20](./Picture20.png) 
+
+</div>
 
 Mình sẽ giải thích chương trình:
 	Bắt đầu từ Start(), ngay khi chương trình bắt đầu chạy, những Component trong Unity sẽ được khởi tạo các dữ liệu y như những gì bạn viết trong đây:
@@ -171,16 +212,20 @@ Từ dòng 6 – dòng 10: Bạn sẽ khai báo 3 biến của Component để d
 -	speed: Dùng để kiểm soát tốc độ scroll của quad.
 -	offset: Độ dời. Vector2 ở đây là vector hai chiều (x, y) của khung offset nằm trong Material/Background khi bạn nhấp vào đấy. Số “2” tương ứng với index của offset trong khung (Vậy vector1 sẽ biểu diễn (x,y) của Tiling, thế thôi). Bạn khởi tạo x = 0, y = 0 cú pháp zero.
 
-<p align="center">
-  <img src="./Picture21.png" alt="Picture 21" >
-</p>
+<div align="center">
+
+  ![Picture 21](./Picture21.png) 
+
+</div>
 
 -	_mat: Khi tạo 3D Object quad thì thứ để Unity 2D nhận biết và hiển thị quad cho bạn xem chính là Material, bạn gán cho nó là biến _mat để dùng.
 Dòng 14 là dòng với nội dung get Material mình vừa nói để làm việc. Để hiểu cú pháp, bạn đối chiếu với hình dưới:
 
-<p align="center">
-  <img src="./Picture22.png" alt="Picture 22" >
-</p>
+<div align="center">
+
+  ![Picture 22](./Picture22.png) 
+
+</div>
 
 _mat sẽ ánh xạ đến thành phần Materials nằm trong Component Renderer.
 
@@ -194,22 +239,32 @@ Thế là xong, bạn nhấp vào run, truyền giá trị speed và sửa lỗi
 
 
 
-<p align="center">
-  <img src="./Picture23.png" alt="Picture 23" >
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./Picture24.png" alt="Picture 24" >
-</p>
+  ![Picture 23](./Picture23.png) 
+
+</div>
+
+<div align="center">
+
+  ![Picture 24](./Picture24.png) 
+  
+</div>
 
 ### Tài liệu học tập và cộng đồng lập trình game bằng Unity
 Engine Unity cực kỳ nổi tiếng nên tài liệu rất nhiều nhé, mình sẽ chia sẻ một số tài liệu tham khảo cho Unity 2D:
-Tài liệu:
+
+**Tài liệu:**
 Bộ tài liệu lập trình Game Mobile Unity 2D tiếng Việt.
+
 Unity 2D game development.
+
 Unity 4.3 2D Tutorial: Getting Started.
-Cộng đồng:
+
+**Cộng đồng:**
+
 Forum Unity: https://forum.unity.com/.
+
 Answer Unity: https://answers.unity.com.
 
 ## Liệu mình có cơ hội lập nghiệp với Unity 2D không?
@@ -219,10 +274,14 @@ Các công ty Việt Nam cũng cho biết nhu cầu nguồn lực cho lập trì
 
 Nhu cầu rất nhiều nhưng nhân lực thực tế rất thiếu đủ để thấy lập trình viên game như Unity Developer là có giá thế nào rồi nhỉ. Còn chần chờ gì nữa mà không đến với lập trình Unity, vì ở phía xa con đường khá rộng rãi đó là cơ hội nghề nghiệp và các gamer hàng ngày đón chờ game bom tấn đang vẫy gọi bạn đấy.
 
-Tham khảo:
+Nguồn tham khảo:
+
 https://www.stdio.vn/articles/gameobject-thao-tac-voi-c-script-353.
+
 https://docs.unity3d.com/.
+
 https://users.soict.hust.edu.vn/trungtt/uploads/slides/UNITY2_Unity_Basic.pdf.
 
 https://docs.unity3d.com/ScriptReference/Material.SetTextureOffset.html.
+
 https://niviki.com/gioi-thieu-so-luoc-ve-su-dung-script-trong-unity/.
