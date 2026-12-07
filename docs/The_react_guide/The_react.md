@@ -1,8 +1,11 @@
 # React Native – Ngôn ngữ tương lai của các nền tảng di động
 *Description:* Bạn đang khát khao trở thành một lập trình viên di động thực thụ có thể xây dựng những ứng dụng cuốn hút hàng triệu lượt trải nghiệm? Bạn đang phân vân không biết nên lựa chọn công cụ nào làm hành trang cho mình trên con đường đó? Theo thời gian, bạn lo lắng rằng trong tương lai công cụ đó liệu có còn phổ biến ở lĩnh vực mà bạn đang dốc sức đầu tư? React Native là câu trả lời cho bạn ngay bây giờ, trong tương lai.
-<p align="center">
-  <img src="./Picture1.png" alt="Picture 1">
-</p>
+
+<div align="center">
+
+![Caption](./Picture1.png)
+
+</div>
 
 ## React Native là gì?
 React Native là một framework mã nguồn mở dùng để xây dựng các ứng dụng di động sử dụng javascript do Facebook phát hành. Framework này có cấu trúc thiết kế giống như React - các giao diện, chức năng được cấu thành từ các thành phần con (component). Được sử dụng để phát triển nhiều ứng dụng di động khác nhau như Android, iOS, Web, UWP.
