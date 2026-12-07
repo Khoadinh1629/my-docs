@@ -3,7 +3,7 @@
 
 <div align="center">
 
-![Caption](./Picture1.png)
+  ![Picture 1](./Picture1.png)
 
 </div>
 
@@ -11,9 +11,11 @@
 React Native là một framework mã nguồn mở dùng để xây dựng các ứng dụng di động sử dụng javascript do Facebook phát hành. Framework này có cấu trúc thiết kế giống như React - các giao diện, chức năng được cấu thành từ các thành phần con (component). Được sử dụng để phát triển nhiều ứng dụng di động khác nhau như Android, iOS, Web, UWP.
 
 ### Sự khác biệt của Native và Hybrid
-<p align="center">
-  <img src="./Picture2.png" alt="Picture 2">
-</p>
+<div align="center">
+
+  ![Picture 2](./Picture2.png) 
+
+</div>
 
 Hybrid apps có thể được xây dựng cho bất kỳ nền tảng nào từ một code base duy nhất, nên chúng rẻ hơn nhiều so với native apps. Việc xây dựng một hybrid app cũng thường nhanh hơn một native app, các hybrid apps sử dụng chung một code base duy nhất để chạy trên nhiều nền tảng. Từ đó nó cũng rút ngắn đáng kể thời gian ra mắt thị trường.
 Tuy nhiên Hybrid apps chỉ là lựa chọn hợp lý để phát triển các sản phẩm có ngân sách và thời gian phát triển hạn hẹp. Đối với những dự án lớn với thời gian lâu dài, đòi hỏi hiệu năng cao để tăng trải nghiệm khách hàng thì hiệu năng của Hybrid apps sẽ bị giảm và không tương tác được hết các tài nguyên hệ thống phần mềm và phần cứng. Khi phân tích performance của Hybrid so với Native, rõ ràng các Native app sẽ nhanh hơn do chúng được xây dựng với framework có nguồn gốc từ platform. Ngoài ra, chúng có thể hoạt động ở chế độ ngoại tuyến, đây vẫn là một vấn đề đối với các ứng dụng xây dựng bởi Hybrid app, mà bạn biết đâu phải lúc nào người dùng cũng đến nơi có mạng internet. Vì những lý do này mà React Native thường là lựa chọn số 1 trong mắt các công ty lớn.
@@ -25,27 +27,37 @@ https://reactjs.org/versions/.
 
 ## Học React Native cần gì?
 ### Biết cách thức mà React Native hoạt động:
-<figure align="center">
-  <img src="./Picture3.png" alt="Picture 3">
-  <figcaption>Hình vẽ mô tả cho hoạt động của React.</figcaption>
-</figure>
+
+<div align="center">
+
+  ![Picture 3](./Picture3.png) 
+
+  *Hình vẽ mô tả cho hoạt động của React.*
+
+</div>
 
 Để hiểu về nền tảng kỹ thuật của React Native, chúng ta cần tìm hiểu một trong những tính năng của React đó là Virtual DOM. Virtual DOM hoạt động như một layer nằm giữa, mô tả về cách hiển thị mọi thứ và công việc được thực hiện để show trên page. Để hiển thị UI trên browser, developer phải sửa DOM (Document Object Model) của browser. Đây là cách tốn hiệu năng vì viết lại DOM nhiều lần sẽ tác động đáng kể đến performance. Dưới đây là cách mà React Native hoạt động. Thay vì render DOM của browser, Reat Native gọi Objective-C API để hiển thị lên iOS component, hoặc Java API để hiển thị lên Android component. Bridge là cầu nối giữa các React Component với native UI element tương ứng ví dụ như View có thể là iOS UIView.
 
-<p align="center">
-  <img src="./Picture4.png" alt="Picture 4" width="570">
-</p>
+<div align="center">
+
+  ![Picture 4"](./Picture4.png) 
+
+</div>
 
 Khái niệm quan trọng tiếp theo cần biết là Rendering Lifecycle. Đối với React, khi chạy trong browser, vòng đời của nó bắt đầu khi mounting các React Component.
 
-<p align="center">
-  <img src="./Picture5.png" alt="Picture 5">
-</p>
+<div align="center">
+
+  ![Picture 5](./Picture5.png) 
+
+</div>
 
 Sau đó React xử lý việc rendering và rerendering các component cần thiết.
-<p align="center">
-  <img src="./Picture6.png" alt="Picture 6">
-</p>
+<div align="center">
+
+  ![Picture 6](./Picture6.png) 
+
+</div>
 
 Đối với trạng thái render, dev trả về HTML markup từ method render của React component mà React sau đó hiển thị trực tiếp vào page khi cần thiết
 Vòng đời của React Native thì cũng tương tự như vậy, nhưng quá trình render hơi khác ở chỗ Bridge là Bridge biên dịch các mã JS và gọi platform của host, các API và các UI elements. Vì React Native không chạy trên main thread, nó có thể chạy bất đồng bộ nên nó không ảnh hưởng đến trải nghiệm của người dùng.
@@ -146,9 +158,11 @@ emu -avd doo1
 
 ```
 
-<p align="center">
-  <img src="./Picture7.png" alt="Picture 7">
-</p>
+<div align="center">
+
+  ![Picture 7](./Picture7.png) 
+
+</div>
 
 4. Cài đặt react-native
 
@@ -176,9 +190,12 @@ react-native run-android
 `emu @Pixel_API_23` => tương ứng với cái alias ở trên kia nhé!  Trong terminal trỏ đến thư mục của app rồi chạy lệnh `yarn start`.
 2.	Build app
 Giữ nguyên tab terminal tab trên nhé, mở tab mới cũng trỏ đên thư mục đó và chạy lệnh sau để build app `react-native run-android`. Việc còn lại là thưởng thức thành quả lao động tương tự như bạn thấy đây.
-<p align="center">
-  <img src="./Picture8.png" alt="Picture 8">
-</p>
+
+<div align="center">
+
+  ![Picture 8](./Picture8.png) 
+
+</div>
 
 ## Học React Native căn bản
 Các bạn fresher thường lo lắng rằng tự học React native có khó không? Tất nhiên sẽ không dễ vì khi bắt đầu bất cứ một thứ gì mới mẻ, bạn sẽ đều cảm thấy khó khăn. Nhưng yên tâm đi, với Reactive, nếu có lộ trình học đúng đắn cùng với tài liệu chất lượng và sự cần cù, chăm chỉ, chắc chắn bạn sẽ chẳng những không thấy khó mà thay vào đó là cảm giác cực kỳ đơn giản, dễ tiếp thu.
@@ -193,9 +210,12 @@ Các forum của cộng đồng người dùng React Native: GitHub, stackoverfl
 
 ### Lộ trình học phù hợp nhất
 Nhìn chung các khóa học và tài liệu đều bao gồm những nội dung theo trình tự sau:
-<p align="center">
-  <img src="./Picture9.png" alt="Picture 9" >
-</p>
+
+<div align="center">
+
+  (./Picture9.png) ![Picture 9]
+  
+</div>
 
 -	Java Script (ES6): Như mình đã nói phần trước, đây là bước tiên quyết.
 -	Tìm hiểu các Component: Đây là phần quan trọng nhất của cả lộ trình, bạn sẽ phải học và hiểu thật kỹ cách dùng các Component cơ sở như: Text, View, Image... Component lẫn Advanced Component như: Tạo Mennu slider, Tabbar và cách truyền tham số giữa chúng.
