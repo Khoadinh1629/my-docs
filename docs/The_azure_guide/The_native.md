@@ -1,8 +1,10 @@
 # Microsoft Azure – Giải pháp điện toán đám mây tối ưu nhất cho doanh nghiệp chuyển đổi số
 
-<p align="center">
-  <img src="./Picture1.png" alt="Picture 1">
-</p>
+<div align="center">
+
+  ![Picture 1](./Picture1.png)
+
+</div>
 
 **Description:** Microsoft Azure hẳn là khái niệm vẫn khá khá xa lạ với chúng ta, thế nhưng đối với những người am hiểu trong lĩnh vực công nghệ, những gi mà Azure mang lại thì vô cùng tuyệt vời. Thế Azure là gì và chúng ta có thể khai thác gì từ nó? Hãy cùng nhau tìm hiểu.
 ## Azure là gì?
@@ -15,10 +17,13 @@ Microsoft Azure là điển hình của 1 loại Public Cloud, tất cả phần
 ## Mô hình quản lý dữ liệu trong Microsoft Windows Azure
 Tương tự như những công cụ cloud khác, Microsoft Azure gồm 3 cấu trúc cơ bản IAAS - PAAS – SAAS:
 
-<figure align="center">
-  <img src="./Picture2.png" alt="Alt text">
-  <figcaption>Figure 1: Cấu trúc quản lý dữ liệu trong Microsoft Windows Azure.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 2](./Picture2.png)
+
+  *Figure 1: Cấu trúc quản lý dữ liệu trong Microsoft Windows Azure.*
+
+</div>
 
 IaaS là viết tắt bởi Infrastructure as a Service. Nó được coi là Host (chủ nhà), cung cấp Remote Desktop, Virtual machine và Sever. Với 1 máy ảo Azure sẽ quản lý tất cả các lý tự, các hệ điều hành của thiết bị bạn đang chạy.
 
@@ -27,10 +32,13 @@ PaaS là viết tắt của Platform-as-a-Service và có công dụng là Bulid
 SaaS là viết tắt cho Software As A Service hay còn được gọi là Consume (tiêu thụ). Nó cho phép người dùng truy cập các ứng dụng trực tuyến được gửi qua internet và web mà không cần lo lắng về việc cài đặt.
 
 ## Các dịch vụ được cung cấp bởi Azure
-<figure align="center">
-  <img src="./Picture3.png" alt="Alt text">
-  <figcaption>Figure 2: Bản tóm tắt các dịch vụ Azure đem đến cho khách hàng.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 3](./Picture3.png)
+
+  *Figure 2: Bản tóm tắt các dịch vụ Azure đem đến cho khách hàng.*
+
+</div>
 
 Azure cung cấp các dịch vụ đầy đủ trong mọi lĩnh vực. Từ DevOps đến phân tích kinh doanh cho đến Internet of Things, bạn có thể bắt đầu xây dựng và triển khai mở rộng hiệu quả nhất với nguồn ngân sách của bạn. Lưu trữ trên Azure sẽ giúp bạn dễ dàng truy cập được dữ liệu từ nhiều nguồn, từ nhiều thiết bị khác nhau ở mọi nơi, đảm bảo tính an toàn dữ liệu. Bạn có thể xem hình và tham khảo tại để biết cụ thể thông tin các loại dịch vụ họ cung cấp:
 
@@ -43,40 +51,55 @@ http://azure.microsoft.com/en-us/
 
 Đăng nhập vào MS Azure của bạn (Nếu bạn chưa có thì nhấp create an account nhé):
 
-<figure align="center">
-  <img src="./Picture4.png" alt="Alt text">
-  <figcaption>Figure 3: Trang đăng nhập.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 4](./Picture4.png)
+
+  *Figure 3: Trang đăng nhập.*
+
+</div>
 
 Kích chọn SQL Database
 
-<figure align="center">
-  <img src="./Picture5.png" alt="Alt text">
-  <figcaption>Figure 4: Cửa sổ SQL Database..</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 5](./Picture5.png)
+
+  *Figure 4: Cửa sổ SQL Database.*
+
+</div>
 
 Click vào “Server: Configure required settings” 🡪 Create a new server. Nhớ điền thông tin vào các trường đánh dấu * đỏ nhé rồi nhấn Select. Sau đó, chọn cấu hình SQL Database. Tùy theo giá tiền chi trả, Database của bạn sẽ có tốc độ truy cập khác nhau, mặc định sẽ là S2 Standard.
 
-<figure align="center">
-  <img src="./Picture6.png" alt="Alt text">
-  <figcaption>Figure 5: Bảng đăng ký dịch vụ.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 6](./Picture6.png)
+
+  *Figure 5: Bảng đăng ký dịch vụ.*
+
+</div>
 
 Tới đây thì cơ bản đã hoàn thành bước tạo SQL Database trên Microsoft Azure. Bạn sẽ thấy screen như dưới đây nếu tạo lập thành công:
 
-<figure align="center">
-  <img src="./Picture7.png" alt="Alt text">
-  <figcaption>Figure 6: Kết quả đăng ký.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 7](./Picture7.png)
+
+  *Figure 6: Kết quả đăng ký.*
+
+</div>
 
 Do bài viết có hạn, mình chỉ hướng dẫn bạn cách tạo database. Bạn còn 1 bước quan trọng nữa là phải White-list IP Client để connect lên SQL Database từ máy của bạn được hướng dẫn ở đường link sau:
 
 https://doc.sitecore.com/developers/managed-cloud/en/ip-whitelisting-for-azure-sql-server-and-web-apps.html.
 
-<figure align="center">
-  <img src="./Picture8.png" alt="Alt text">
-  <figcaption>Figure 7: Your image caption goes here.</figcaption>
-</figure>
+<div align="center">
+
+  ![Picture 8](./Picture8.png)
+
+  *Figure 7: Your image caption goes here.*
+  
+</div>
 
 ## Azure DevOps là gì?
 
@@ -130,19 +153,21 @@ Bạn cần có 1 vốn kiến thức về cloud và một số bộ kỹ năng 
 
 ![Picture9.png](Picture9.png)
 
-Theo kinh nghiệm của chị Trần Thị Phương Thảo, một thí sinh đã thi đậu chứng chỉ Microsoft Certified Azure Developer Associate vào tháng 6 năm 2019 chia sẻ: Thời gian thi là 3 tiếng gồm tổng cộng 51 câu hỏi. Đầu tiên là 31 câu hỏi về những lý thuyết chung chung. Sau đó là 3,4 case studies. Mỗi case study gồm khoảng 4-6 câu hỏi để giải quyết tình huống cho bài toán đó. Kế hoạch luyện thi được chị chia thành 3 tuần với những nội dung như sau
-Tuần 1 - đọc tài liệu cơ bản trên trang của Microsoft: https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/ và pluralsight: https://www.pluralsight.com/paths/developing-solutions-for-microsoft-azure-az-203, khi xong mỗi chương có quiz để kiểm tra lại và có điểm cho mỗi phần đã hoàn thành.
+Theo kinh nghiệm của chị Trần Thị Phương Thảo, một thí sinh đã thi đậu chứng chỉ Microsoft Certified Azure Developer Associate vào tháng 6 năm 2019 chia sẻ: Thời gian thi là 3 tiếng gồm tổng cộng 51 câu hỏi. Đầu tiên là 31 câu hỏi về những lý thuyết chung chung. Sau đó là 3,4 case studies. Mỗi case study gồm khoảng 4-6 câu hỏi để giải quyết tình huống cho bài toán đó. Kế hoạch luyện thi được chị chia thành 3 tuần với những nội dung như sau:
 
-Tuần 2 - xem video của khoá AZ-203 Developing Solutions for Microsoft Azure Exam Prep trên Udemy của Scott Duffy. Chị chia sẻ thấy ai thi môn này đều ôn cái này hết.
-
-Tuần 3 - review lại kiến thức bằng cách vào Repo Azure Study Groups AZ-203 trên trang GitHub của Jazzy Wagdaddy. Trong hoàn cảnh bể tài liệu rộng miên man, lung tung cả lên thì bài giảng ở đây là 1 công cụ tiện lợi với bạn.
+- **Tuần 1:** Đọc tài liệu cơ bản trên trang của [Microsoft Learn (Azure Fundamentals)](https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/) và [Pluralsight (AZ-203)](https://www.pluralsight.com/paths/developing-solutions-for-microsoft-azure-az-203), khi xong mỗi chương có quiz để kiểm tra lại và có điểm cho mỗi phần đã hoàn thành.
+- **Tuần 2:** Xem video của khoá **AZ-203 Developing Solutions for Microsoft Azure Exam Prep** trên Udemy của Scott Duffy. Chị chia sẻ thấy ai thi môn này đều ôn cái này hết.
+- **Tuần 3:** Review lại kiến thức bằng cách vào Repo **Azure Study Groups AZ-203** trên trang GitHub của Jazzy Wagdaddy. Trong hoàn cảnh bể tài liệu rộng miên man, lung tung cả lên thì bài giảng ở đây là 1 công cụ tiện lợi với bạn.
 
 Chỉ 3 tuần luyện tập chăm chỉ là chị đã thi đậu rồi đấy. Về phần bạn, bạn sẽ trở thành một Azure Developer kế tiếp chứ?
 
 # Kết luận
 Bài viết này đem đến cho các bạn cái nhìn tổng quan về Microsoft Azure và Azure DevOps, đồng thời cung cấp cho bạn 1 lộ trình học để trở thành 1 Azure developer chuyên nghiệp. Hy vọng các bạn tìm thấy được những điều bổ ích từ bài viết và chúc các bạn thành công trên con đường lập nghiệp với Azure.
 
-Tham khảo:
+Nguồn tham khảo:
+
 https://quantrimang.com/microsoft-windows-azure-kham-pha-he-dieu-hanh-dam-may-51203.
+
 https://docs.microsoft.com/en-us/azure/guides/developer/azure-developer-guide.
+
 https://www.simplilearn.com/how-to-become-an-azure-developer-article.
