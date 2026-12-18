@@ -4,7 +4,7 @@
 
 <div align="center">
 
-    ![Picture 1](./Picture1.png)
+  ![Picture 1](./Picture1.png)
 
 </div>
 
@@ -194,7 +194,7 @@ Chọn chủ đề xong thì nhấp vào Next thôi. Android Studio rất cẩn 
 
 <div align="center">
 
-  (./Picture9.png) ![Picture 9]
+  ![Picture 9](./Picture9.png) 
 
   *Cửa sổ verify thông tin cài đặt.*
   
@@ -204,7 +204,7 @@ Nhấp vào *Finish*  để bắt đầu tải xuống các thành phần SDK. C
 
 <div align="center">
 
-  (./Picture10.png) ![Picture 10]
+  ![Picture 10](./Picture10.png) 
 
   *Cửa sổ welcome của Android studio.*
   
@@ -214,7 +214,7 @@ Công đoạn cuối cùng là nhấp vào Start a new Android Studio project v�
 
 <div align="center">
 
-  (./Picture11.png) ![Picture 11]
+  ![Picture 11](./Picture11.png) 
 
   *Giao diện bạn sẽ làm việc, màn hình code ở giữa, hình giả lập ở bên trái.*
 
