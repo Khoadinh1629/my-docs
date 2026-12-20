@@ -17,9 +17,6 @@ Welcome to my **Docs-as-Code** technical documentation portal, built with **Docu
 
 ---
 
-This starts a local development server at `http://localhost:3000` with live hot-reloading as `.md` / `.mdx` files in `./docs/` are edited
-
-
 ## Local Preview (Docusaurus)
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator. To preview this documentation portal locally on your machine, please follow the sections below:
@@ -27,10 +24,13 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 ## Installation
 
 ```bash
+cd <Your project directory>
 npm install
 ```
 
-**Note**: Feel free to use the package manager of your choice.
+Replace `<Your project directory>` with the directory you are working in. These commands will install the Node.js packages in that directory. 
+
+**Note**: Also, feel free to use the package manager of your choice.
 
 ## Local Development
 
@@ -38,7 +38,7 @@ npm install
 npm run start
 ```
 
-This command starts a local development server and opens a browser window. Most changes are reflected live without restarting the server.
+This starts a local development server at `http://localhost:3000` with live hot-reloading as `.md` / `.mdx` files in `./docs/` are edited.
 
 ## Build
 
