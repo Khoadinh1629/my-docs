@@ -23,6 +23,8 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 
 ## Installation
 
+Open a command prompt window (cmd) and type:
+
 ```bash
 cd <Your project directory>
 npm install
