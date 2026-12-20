@@ -1,6 +1,28 @@
-# Website
+# Docusaurus Technical Documentation Portfolio (`my-docs`)
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Welcome to my **Docs-as-Code** technical documentation portal, built with **Docusaurus (Markdown/MDX)** and managed through **Git & GitHub** workflows (branching, commits, and Pull Requests).
+
+## What Is Inside This Repository?
+
+1. **Bilingual REST API Integration Guides (English & Vietnamese):**
+   * **[5G & AI GPU Cloud API Guide](./docs/gpu-api.md)** — Complete API guide with JSON payloads, Bearer token authentication warnings, annotated ShareX UI screenshots, and runnable `cURL` & Python (`requests`) snippets.
+   * **[User Login API Guide](./docs/login-guide.md)** — Quick-start authentication reference.
+   * *Companion Live OpenAPI 3.0 / Swagger UI Demo:* **[View Live Swagger UI](https://khoadinh1629.github.io/-technical-writing-portfolio/)**
+
+2. **12 Vietnamese Developer Guides (IT NAVI Archive — Migrated to Docs-as-Code):**
+   * Originally authored in **2020** (in Google Docs / Microsoft Word) during my freelance collaboration as a Technical Content Writer for **IT NAVI**, and recently converted into **Markdown (`.md`) & Docusaurus** format to provide a cleaner reading structure, syntax-highlighted CLI/code blocks, and Git version control:
+     * **Cloud & Databases:** [Microsoft Azure](./docs/The_azure_guide/) · [SQL](./docs/The_sql_guide/) · [SharePoint](./docs/The_sharedpoint_guide/)
+     * **Backend & Web Frameworks:** [.NET Core](./docs/The_netcore_guide/) · [MVC Architecture](./docs/The_mvc_guide/) · [AJAX](./docs/The_ajax_guide/) · [jQuery](./docs/The_jQuery_guide/) · [CSS Selectors](./docs/The_css_guide/)
+     * **Mobile & Game Development:** [React Native](./docs/The_react_guide/) · [Android](./docs/The_android_guide/) · [iOS](./docs/The_ios_guide/) · [Unity](./docs/The_unity_guide/)
+
+---
+
+This starts a local development server at `http://localhost:3000` with live hot-reloading as `.md` / `.mdx` files in `./docs/` are edited
+
+
+## Local Preview (Docusaurus)
+
+This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator. To preview this documentation portal locally on your machine, please follow the sections below:
 
 ## Installation
 
@@ -8,7 +30,7 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 npm install
 ```
 
-**Note**: feel free to use the package manager of your choice.
+**Note**: Feel free to use the package manager of your choice.
 
 ## Local Development
 
@@ -16,7 +38,7 @@ npm install
 npm run start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+This command starts a local development server and opens a browser window. Most changes are reflected live without restarting the server.
 
 ## Build
 
@@ -24,7 +46,7 @@ This command starts a local development server and opens up a browser window. Mo
 npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+This command generates static content into the `build` directory, which can be served using any static content hosting service.
 
 ## Deployment
 
