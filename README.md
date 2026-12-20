@@ -32,7 +32,7 @@ npm install
 
 Replace `<Your project directory>` with the directory you are working in. These commands will install the Node.js packages in that directory. 
 
-**Note**: Also, feel free to use the package manager of your choice.
+**Note**: Also, feel free to use the package manager (`npm`, `Yarn`, `pnpm`, or `Bun`) of your choice.
 
 ## Local Development
 
