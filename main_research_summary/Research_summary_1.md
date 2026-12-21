@@ -147,8 +147,8 @@ Integrating Deep learning based algorithm into power grid helps the grid to dete
 </div>
 
 **Technical Approach & Documentation Scope:**  
-* Collect voltage ('U'), otal harmonic distortion of voltage and current ('THD_u' and  'THD_i') and short-term flicker severity of power ('P_{st}') data from the power grid controlling system from the Centre for Energy and Environmental Technologies-Explorer (CEETe) in Czech Republic.
-* Design a smart grid control system (proposed) to predict the disturbance in the change of 'U', 'THD_u' and 'THD_i', and 'P_{st}' monitoring by experiment and compare 9 different type of Machine learning and Deep learning based prediction algorithms when applied on the power grid system.
+* Collect voltage ('U'), otal harmonic distortion of voltage and current ('THD_u' and  'THD_i') and short-term flicker severity of power ('P_st') data from the power grid controlling system from the Centre for Energy and Environmental Technologies-Explorer (CEETe) in Czech Republic.
+* Design a smart grid control system (proposed) to predict the disturbance in the change of 'U', 'THD_u' and 'THD_i', and 'P_st' monitoring by experiment and compare 9 different type of Machine learning and Deep learning based prediction algorithms when applied on the power grid system.
 
 <div align="center">
 
@@ -361,16 +361,20 @@ The **foundational** dual-branch **Long Short-Term Memory (`LSTM`)** deep learni
 * Designed and documented the dual-input **LSTM** architecture (1 hidden layer, 14 neurons, 6,552 parameters, MSE loss, Adam optimizer with `lr = 0.001`), complete with forget/input/output gate formulations and layer-by-layer network flow diagrams.
 * Conducted look-back window tuning (`b = 2` to `22`), multi-step error histogram analysis (`1` to `4` steps ahead), training-time profiling, and Cumulative Distribution Function (**CDF**) benchmarks comparing **LSTM, GRU, DNN, Linear Regression (`LR`), and Baseline (`BL`)**.
 
-<div style={{display: 'flex', gap: '20px', alignItems: 'flex-end'}}>
-  <figure style={{flex: 1, margin: 0, textAlign: 'center'}}>
-    <img src="./Telfor_fig5.png" alt="The MSE of the LSTM model" />
-    <figcaption> The Mean Square Errors at different numbers of look-back steps.</figcaption>
-  </figure>
+<div align="center">
 
-  <figure style={{flex: 1, margin: 0, textAlign: 'center'}}>
-    <img src="./Telfor_fig7.png" alt="The CDF of distance error comparison" />
-    <figcaption> The CDF of distance error between LSTM and four other models.</figcaption>
-  </figure>
+  ![Figure 5](./Telfor_fig5.png)
+
+  *The Mean Squared Error (MSE) at different numbers of look-back steps.*
+
+</div>
+
+<div align="center">
+
+  ![Figure 7](./Telfor_fig7.png)
+
+  *The CDF of distance error between LSTM and four other models.*
+
 </div>
 
 ---
