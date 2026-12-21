@@ -73,7 +73,7 @@ A proactive handover algorithm that can help the network system to predict the c
 
   ![Figure_PLOS6](./PLOS_fig6.png)
 
-  *Some user's next suitable cells arrangement results from our article.*
+  *Some results of how our proactive handover algorithm predicts (red dot) correctly the cells users will arrive at (cells colored in green), and steers the users away from these cells if suspects they will be problematic, as well as arrange a suitable cells (cells colored in yellow) for them before they arrive.*
 
 </div>
 
@@ -352,6 +352,7 @@ The **foundational** dual-branch **Long Short-Term Memory (`LSTM`)** deep learni
 <div align="center">
 
   ![Figure 1](./Telfor_fig1.png)
+  
   *A simulated area in London.*
 
 </div>
