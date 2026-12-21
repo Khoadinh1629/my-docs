@@ -17,7 +17,7 @@ Welcome to my **Docs-as-Code** technical documentation portal, built with **Docu
 
 3. **Peer-Reviewed Research & International Publications (8 Papers):**
    * **[Research & Technical Publications Summary](./main_research_summary/Research_summary_1.md)** — Detailed engineering case studies (Problem, proposed solution, key benefits, technical approach), several main results, performance plots, and official DOI links for all **8 international peer-reviewed papers** (PLOS One, MDPI, IEEE, and Springer).
-   * 
+
 ---
 
 ## Local Preview (Docusaurus)
