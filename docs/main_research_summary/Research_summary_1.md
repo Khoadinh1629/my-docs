@@ -31,7 +31,7 @@ As users move rapidly across dense 5G small-cell networks, frequent cell handove
 
   ![Figure_PLOS2](./PLOS_fig2.png)
 
-
+  *An illustration of a mobile system that can predict which cell (base station) the user will arrive at in the near future and handle any potential problem by preparing another good cell for that user.*
 
 </div>
 
