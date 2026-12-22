@@ -228,7 +228,7 @@ Bạn truy cập đường link này, tác giả đã cung cấp các bước đ
 
   ![Picture 7](./Picture7.png)
 
-    *Hình: Trang chủ website được dùng cho ví dụ.
+    *Hình: Trang chủ website được dùng cho ví dụ.*
 
 </div>
 
@@ -261,7 +261,7 @@ Lưu tập tin *index.html* và tải nó vào trong trình duyệt của bạn.
 
   ![Picture 8](./Picture8.png)
 
-    *Hình: Ví dụ về một đoạn chương trình CSS.
+    *Hình: Ví dụ về một đoạn chương trình CSS.*
     
 </div>    
 
