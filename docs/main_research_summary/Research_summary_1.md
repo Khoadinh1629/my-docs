@@ -360,7 +360,7 @@ The **foundational** dual-branch **Long Short-Term Memory (`LSTM`)** deep learni
 **Technical Approach & Documentation Scope:**  
 * Built a **SUMO** vehicular mobility dataset on a real **London** map featuring **100 vehicles** (taxis, buses, and personal vehicles; 80 km/h average speed, 120 km/h max; 1-second GPS sampling), partitioned into Training, Validation, and Testing splits.
 * Designed and documented the dual-input **LSTM** architecture (1 hidden layer, 14 neurons, 6,552 parameters, MSE loss, Adam optimizer with `lr = 0.001`), complete with forget/input/output gate formulations and layer-by-layer network flow diagrams.
-* Conducted look-back window tuning (`b = 2` to `22`), multi-step error histogram analysis (`1` to `4` steps ahead), training-time profiling, and Cumulative Distribution Function (**CDF**) benchmarks comparing **LSTM, GRU, DNN, Linear Regression (`LR`), and Baseline (`BL`)**.
+* Conducted look-back window tuning (`b = 2` to `20`), multi-step error histogram analysis (`1` to `4` steps ahead), and Cumulative Distribution Function (**CDF**) benchmarks comparing **LSTM, GRU, DNN, Linear Regression (`LR`), and Baseline (`BL`)**.
 
 <div align="center">
 
