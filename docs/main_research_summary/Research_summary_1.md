@@ -159,7 +159,7 @@ Integrating Deep learning based algorithm into power grid helps the grid to dete
 </div>
 
 ---
-## Conference paper:
+## Conference papers:
 ### 4. "Distance-of-Pairs Based IQR a New Efficient Approach to Detect Outliers in GPS Trajectory  
 * **Published in:** *AETA 2024* (2024 — LNEE / Scopus) — In-person Oral Presentation **in Brno, Czech Republic**.
 * **Official Link:** [Read full paper via DOI](https://doi.org/10.1007/978-981-95-7534-3_16)
