@@ -11,9 +11,7 @@ Alongside developer tutorials and API documentation, I have authored and structu
 
 These publications demonstrate my ability to collaborate with multinational engineering teams, verify complex algorithms, design system architecture diagrams, and communicate dense technical concepts clearly in English.
 
-:::tip Note on Copyright
-To respect journal copyright policies, full PDFs are hosted on their respective publishers' platforms. Click any **DOI link** below to view the official publication.
-:::
+> **💡 Note on Copyright:** To respect journal copyright policies, full PDFs are hosted on their respective publishers' platforms. Click any **DOI link** below to view the official publication.
 
 ---
 
