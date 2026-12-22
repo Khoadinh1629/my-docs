@@ -129,9 +129,11 @@ Khi sử dụng jQuery, bạn cần chọn các phần tử (query) sau đó th�
 ```javascript
 $("selector").action()
 ```
-`$` là ký hiệu cho biết bạn truy cập jQuery. Hàm `$(  )` (hoặc hàm `Jquery(  )` ) là một Jquery Object, trong cặp `( )` là một chuỗi tham số, có thể là CSS Selector.
-(selector) phần tìm phần tử HTML, theo cách chọn phần tử như đã biết trong CSS (xem thêm chọn phần tử HTML). Ví dụ chọn tất cả các phần tử `p` là `$('p')`, ví dụ chọn phần tử có id là examp là `$('#examp')`, ví dụ chọn các phần tử có class là examclass là `$('.examclass')
-action()` là các hành động trên phần tử đã chọn, là các hàm mà jQuery cung cập, bạn sẽ học dần các hàm này trong tài liệu mình sẽ chia sẻ.
+
+Trong đó:
+- `$` là ký hiệu cho biết bạn truy cập jQuery. Hàm `$(  )` (hoặc hàm `Jquery(  )` ) là một Jquery Object, trong cặp `( )` là một chuỗi tham số, có thể là [CSS Selector](http://www.w3schools.com/cssref/css_selectors.asp)
+- (selector) phần tìm phần tử HTML, theo cách chọn phần tử như đã biết trong CSS (xem thêm [chọn phần tử HTML](https://xuanthulab.net/selector-chon-phan-tu-trong-css.html)). Ví dụ chọn tất cả các phần tử `p` là `$('p')`, ví dụ chọn phần tử có id là examp là `$('#examp')`, ví dụ chọn các phần tử có class là examclass là `$('.examclass').
+- `action()` là các hành động trên phần tử đã chọn, là các hàm mà jQuery cung cập, bạn sẽ học dần các hàm này trong tài liệu mình sẽ chia sẻ.
 
 Dưới đây là các jQuery Selector quan trong hay được sử dụng:
 | No. | Selector | Mô tả |
@@ -209,13 +211,10 @@ Các sự kiện như *click*, *blur*, *focus*…. Cũng như những hiệu ứ
 ## Tài liệu học dành cho bạn.
 Nếu chỉ bài viết này thì mình không thể nào hướng dẫn hết cho các bạn jQuery từ A tới Z được nên cách tốt nhất là bạn nên tự học, mình chỉ trình bày các khái niệm căn bản giúp bạn làm quen với jQuery mà thôi. Dưới đây là những nguồn học jQuery miễn phí tốt nhất, lẽ dĩ nhiên là bạn có kiến thức Javascript căn bản cái đã:
 
-jQuery Documentation
-
-Học jQuery tại W3Schools
-
-jQuery căn bản của izWebz
-
-Serie video học jQuery của Hoctudau
+[jQuery Documentation](https://learn.jquery.com/)  
+[Học jQuery tại W3Schools](http://www.w3schools.com/jQuery/)  
+[jQuery căn bản của izWebz](http://www.izwebz.com/featured/gioi-thieu-v-jquery/)  
+[Serie video học jQuery của Hoctudau](https://www.youtube.com/playlist?list=PL6E95610A1EBD0701)
 
 Mình nghĩ với những nguồn đó bạn có thể thành “Master” jQuery rồi đó. Hãy nhớ rằng jQuery rất dễ học nên bạn không cần quá lo lắng về nó.
 

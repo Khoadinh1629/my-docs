@@ -90,7 +90,7 @@ SharePoint 2019 có thể được cài đặt trên nền Windows Server 2016 h
 </div>
 
 Bước 2: Database server dùng để cài đặt.
-Mình đã cài đặt SQL Server 2017 phiên bản dùng thử trên máy ảo Azure của mình và thiết lập instance phiên bản dùng thử mặc định của SQL Server 2017 với Latin1_General_CI_AS_KS_WS. Mình sẽ không đi sâu vào chi tiết về cài đặt SQL Server trong bài viết này.
+Mình đã cài đặt SQL Server 2017 phiên bản dùng thử trên máy ảo Azure của mình và thiết lập instance phiên bản dùng thử mặc định của SQL Server 2017 với *Latin1_General_CI_AS_KS_WS*. Mình sẽ không đi sâu vào chi tiết về cài đặt SQL Server trong bài viết này.
 
 <div align="center">
 
@@ -99,7 +99,7 @@ Mình đã cài đặt SQL Server 2017 phiên bản dùng thử trên máy ảo 
 </div>
 
 Bước 3: Cài đặt các thành phần tiên quyết khác:
-Ngoài Windows Server 2019 và SQL Server 2017, bạn cần cài thành phần của Windows Server. Tác giả Mikhail – Một kỹ thuật viên IT đã chia sẻ 1 PS script chứa toàn bộ các thành phần cần cài đặt. Bạn tải về và thực thi trong PowerShell hay PowerShell ISE window.
+Ngoài Windows Server 2019 và SQL Server 2017, bạn cần cài thành phần của Windows Server. Tác giả Mikhail – Một kỹ thuật viên IT đã chia sẻ 1 [PS script](https://github.com/mikerodionov/ps-scripts/blob/master/SharePoint2019/prerequisitrs_install.ps1) chứa toàn bộ các thành phần cần cài đặt. Bạn tải về và thực thi trong PowerShell hay PowerShell ISE window.
 
 <div align="center">
 
@@ -155,7 +155,7 @@ Khi quá trình cài đặt hoàn tất, bạn có thể bấm Close và chuyể
 
 </div>
 
-Như thế là bạn đã cài đặt được SharePoint 2019 rồi đấy. Do bài viết có hạn, phần cấu hình các bạn có thể tham khảo ở đây tại mục “Run the SharePoint Products Configuration Wizard”, cũng tương đối nhẹ nhàng thôi.
+Như thế là bạn đã cài đặt được SharePoint 2019 rồi đấy. Do bài viết có hạn, phần cấu hình các bạn có thể tham khảo [ở đây](https://docs.microsoft.com/en-us/sharepoint/install/install-sharepoint-server-2016-on-one-server) tại mục “Run the SharePoint Products Configuration Wizard”, cũng tương đối nhẹ nhàng thôi.
 
 
 Tài liệu hướng dẫn và cơ hội nghề nghiệp với Sharepoint.

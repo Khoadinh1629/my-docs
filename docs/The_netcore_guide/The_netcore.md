@@ -132,7 +132,7 @@ https://tedu.com.vn/khoa-hoc/khoa-hoc-aspnet-core-co-ban-14.html
 
 http://devpro.kase.edu.vn/khoa-lap-trinh-net/?gclid=EAIaIQobChMI266k1a-D6QIV3MEWBR2uXQ0TEAAYASAAEgKWNPD_BwE
 
-Sách và giáo trình hay (Có tính phí nhé): .NET Core in Action, Programming ASP.NET Core, Exploring the .NET Core 3.0. (The links)
+Sách và giáo trình hay (Có tính phí nhé): [.NET Core in Action](https://www.manning.com/books/asp-net-core-in-action), [Programming ASP.NET Core](https://www.amazon.com/gp/product/150930441X), [Exploring the .NET Core 3.0.](https://www.amazon.com/Exploring-NET-Core-3-0-Runtime/dp/1484251121). 
 
 ## Kết luận
 Bài viết này giúp các bạn hiểu những khái niệm ban đầu về .NetCore. Đây là framework dễ học, hiện đại và tính linh hoạt cao. Ngoài ra nhu cầu công việc về .Net Core lại rất hứa hẹn. Đây là mức lương trung bình hằng năm của nhà phát triển .Net Core theo Ziprecbeaner:
