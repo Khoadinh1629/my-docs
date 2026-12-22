@@ -263,7 +263,7 @@ Sau đây là kết quả khi chạy chương trình:
 
 </div>
 
-Tham khảo đoạn chương trình đầy đủ và kết quả build tại đây. (Link)
+Tham khảo đoạn [chương trình](https://r.je/mvc.phps) đầy đủ và kết quả build [tại đây](https://r.je/mvc.php).
 
 ## Mô hình MVC sẽ giúp bạn phát triển sự nghiệp như thế nào?
 Mô hình MVC rất phổ biến trong lập trình. Rất nhiều công ty đang xây dựng nền tảng công nghệ của họ trên mô hình này như: Microsoft, GoDaddy, Dell Visual Studio. Chính vì thế, Bạn nên tìm hiểu nhiều về mô hình MVC trước khi gia nhập bất kỳ công ty công nghệ nào.
@@ -272,9 +272,9 @@ Hơn nữa, nên việc hiểu rõ được MVC, bạn sẽ dễ dàng học s�
 
 Các tài liệu học tập dành cho bạn:
 
-Sách: ASP.NET MVC2 (Rahul Sahay). (Link)
+Sách: [ASP.NET MVC2](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.in%2FBuilding-Single-Page-ASP-NET-Angular-ebook%2Fdp%2FB00TQXRQKY&psig=AOvVaw3cHwpiKloyTTZcwKjp_fl0&ust=1588868087597000&source=images&cd=vfe&ved=0CA0QjhxqFwoTCKjPl47Rn-kCFQAAAAAdAAAAABAD) (Rahul Sahay). 
 
-Bài giảng: Tutorial MVC5. (Link)
+Bài giảng: [Tutorial MVC5](http://www.asp.net/mvc/tutorials/mvc-5/introduction/getting-started). 
 
 Videos: https://www.youtube.com/watch?v=-pzwRwYlXMw.
 

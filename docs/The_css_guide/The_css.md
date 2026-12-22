@@ -59,9 +59,9 @@ Bố cục CSS chủ yếu dựa vào mô hình hộp . Mỗi khối chiếm kho
 </div>
 
 Bố cục CSS chủ yếu dựa vào mô hình hộp.
-●	padding (vùng đệm): không gian xung quanh nội dung (ví dụ: xung quanh đoạn văn bản).
-●	border (đường viền): đường liền nằm ngay bên ngoài phần đệm.
-●	margin (lề): khoảng cách xung quanh bên ngoài của phần tử.
+- Padding (vùng đệm): không gian xung quanh nội dung (ví dụ: xung quanh đoạn văn bản).
+- Border (đường viền): đường liền nằm ngay bên ngoài phần đệm.
+- Margin (lề): khoảng cách xung quanh bên ngoài của phần tử.
 Cấu trúc một đoạn CSS bao gồm 4 phần như thế này:
 
 
@@ -75,9 +75,9 @@ Vùng chọn {
 
 <div align="center">
 
-    ![Picture 5](./Picture5.png)
+![Picture 5](./Picture5.png)
 
-    *Hình: Cấu trúc của chương trình CSS
+*Hình: Cấu trúc của chương trình CSS.*
 
 </div>
 

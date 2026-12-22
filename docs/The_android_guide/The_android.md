@@ -105,10 +105,10 @@ Trước hết, máy tính của bạn phải có Java vì như mình đã trìn
 
 Để kiểm tra xem máy tính bạn đã có Java chưa, cách dễ và tin cậy nhất là dùng Terminal. Bạn  mở Terminal và gõ lệnh: `java -version`. Nếu kết quả hiển thị thông tin của Java thì  máy của bạn đã cài nó rồi. Nếu bạn không thấy chưa cài đặt Java thì Terminal có thể sẽ hiện một số thông báo đại loại như: `-bash: java: command not found` hoặc có thể báo `No Java runtime present, requesting install`. Khi đó hãy cài đặt Java theo chỉ dẫn sau:
 
-JDK là gì? Hướng Dẫn Download và Cài Đặt JDK (Java Development Kit) (Hyper...)
+[JDK là gì? Hướng Dẫn Download và Cài Đặt JDK (Java Development Kit)](https://vntalking.com/huong-dan-download-va-cai-dat-jdk-java-development-kit.html)
 
 Cài đặt Android Studio trên hệ điều hành Window
-Vì Android Studio được Google liên tục cập nhật nên phiên bản bạn thấy có thể rất mới hơn so với ảnh tham khảo dưới đây Đầu tiên là bạn vào link của Android Studio để download Android Studio. (Hyper...)
+Vì Android Studio được Google liên tục cập nhật nên phiên bản bạn thấy có thể rất mới hơn so với ảnh tham khảo dưới đây Đầu tiên là bạn vào link của Android Studio để download về [tại đây](https://developer.android.com/studio/). 
 
 Khi bạn nhấp vào nút *Download Android Studio*, bạn cần đồng ý với các điều khoản và điều kiện sử dụng. Khi đó tập tin Android Studio sẽ được tải về và bạn thực hiện cài đặt như khi bạn bạn cài những ứng dụng khác trên Window.
 
@@ -157,7 +157,7 @@ export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 ```
 
-Nếu không trục trặc gì thì kết quả của bạn sẽ giống như sau:
+Nếu không có trục trặc gì thì kết quả của bạn sẽ giống như sau:
 
 <div align="center">
 
@@ -222,7 +222,7 @@ Công đoạn cuối cùng là nhấp vào Start a new Android Studio project v�
 </div>
 
 ## Cơ hội nghề nghiệp và những triển vọng:
-Lương khởi điểm cho người lập trình Android trung bình là 500 USD trở lên, các công ty lớn sẵn sàng săn đón và chi ra mức lương khá cao để chiêu mộ nếu bạn là người giỏi hoặc có kinh nghiệm lâu năm trong lĩnh vực này. Vì thế bạn có thể yên tâm khi cơ hội nghề nghiệp là rộng mở với nghề lập trình viên Android.
+**Lương khởi điểm cho người lập trình Android trung bình là 500 USD trở lên**, các công ty lớn sẵn sàng săn đón và chi ra mức lương khá cao để chiêu mộ nếu bạn là người giỏi hoặc có kinh nghiệm lâu năm trong lĩnh vực này. Vì thế bạn có thể yên tâm khi cơ hội nghề nghiệp là rộng mở với nghề lập trình viên Android.
 Bài viết này cung cấp cho bạn cái nhìn tổng quan về hệ điều hành di động phát triển nhất trên thế giới Android và các công cụ để bạn làm việc với nó. Cơ hội nghề nghiệp ngay trước mắt, mức đãi ngộ khủng, lộ trình học có sẵn và được chứng nhận bởi những bậc thầy thì chẳng có lý gì nữa mà không chinh phục Android ngay bây giờ phải không bạn?
 
 Tham khảo:

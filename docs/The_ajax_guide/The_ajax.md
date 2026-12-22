@@ -226,14 +226,16 @@ echo json_encode($_POST['string']);
 ```
 
 hi bạn click vào button View more sau 3 giây sẽ hiển thị một đoạn text lên. Ở đây các bạn có thể thực hiện việc ajax này bằng javascript thuần (sử dụng các phương thức trong lớp XMLHttpRequest) hoặc sử dụng thư viện jQuery cái mà cũng được viết bằng js. Trong ví dụ này thì thực hiện nó thông qua jQuery.
-Học AJAX như thế nào?
-Bạn cần lưu ý AJAX không phải là ngôn ngữ lập trình riêng, cũng không phải là một kĩ năng mới mà là một bộ kỹ thuật phát triển web luôn đi đôi với JavaScript, XML nên các điều kiện bắt buộc để tiếp thu AJAX đó là: bạn đã học JavaScript, HTML, XML. Khi đã vững các kiến thức này rồi, việc tìm hiểu AJAX chẳng có gì phức tạp.
-Mình chia sẻ bạn một số tài nguyên web miễn phí nhé:
-Bài giảng hướng dẫn trực tuyến: Udacity, Classcentral.
-Tài liệu, giáo trình:
-Aspects of AJAX (Matthias Hertel).
-AJAX and JSON with jQuery (Sách của MIT).
-Mastering Ajax (Brett McLaughlin).
+
+## Học AJAX như thế nào?
+Bạn cần lưu ý **AJAX không phải là ngôn ngữ lập trình riêng, cũng không phải là một kĩ năng mới** mà là một bộ kỹ thuật phát triển web luôn đi đôi với JavaScript, XML nên các điều kiện bắt buộc để tiếp thu AJAX đó là: bạn đã học JavaScript, HTML, XML. Khi đã vững các kiến thức này rồi, việc tìm hiểu AJAX chẳng có gì phức tạp.
+
+Mình chia sẻ bạn một số tài nguyên web miễn phí nhé:  
+- Bài giảng hướng dẫn trực tuyến: [Classcentral](https://www.classcentral.com/course/udacity-intro-to-ajax-2997).
+- Tài liệu, giáo trình:
+  - [Aspects of AJAX](http://www.freebookcentre.net/web-books-download/Aspects-of-AJAX-(PDF-142P).html) (Matthias Hertel).
+  - [AJAX and JSON with jQuery](http://www.freebookcentre.net/web-books-download/AJAX-and-JSON-with-jQuery.html) (Sách của MIT).
+  - [Mastering Ajax](http://www.freebookcentre.net/web-books-download/Mastering-Ajax-(Brett-McLaughlin).html) (Brett McLaughlin).
 
 
 Chỉ cần bấy nhiêu thôi, bạn đã lĩnh hội AJAX rồi và sẵn sàng nâng tầm lập trình của mình lên một đẳng cấp mới khiến các bạn bè, đồng nghiệp phải nể phục, khiến các nhà tuyển dụng chú ý đến đấy nhé.

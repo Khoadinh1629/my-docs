@@ -71,13 +71,13 @@ Kế đến là công cụ soạn thảo. Unity đã tích hợp một editor v�
 
 Mặc định Unity đã tạo giúp bạn những lệnh sau:
 -	MonoBehaviour class: Đây là class cho script của bạn tên class cũng là tên script bạn đặt.
--	Thư viện riêng của Unity: Unity Engine và System Collection (Đừng tự bỏ cái nào nhé)
+-	Thư viện riêng của Unity: [Unity Engine](https://docs.unity3d.com/ScriptReference/30_search.html?q=Unity+Engine) và [System Collection](https://docs.unity3d.com/ScriptReference/30_search.html?q=System.Collections) (Đừng tự bỏ cái nào nhé).
 -	Hai funtion được tạo sẵn là Start() và Update().	
 
 ## Xây dựng chương trình Unity 2D đầu tiên của bạn
 Mình sẽ lấy ví dụ tạo hiệu ứng dịch chuyển hình nền tự động liên tục từ trên xuống (gọi là Scrolling Background) nhé. Đây là hiệu ứng rất phổ biến trong các game 2D mà trò chơi Planes như mình đã nói là 1 ví dụ.
 
-Bước thứ nhất là tạo Object. Để đỡ mất thời gian, mình mượn luôn bộ Assets của bạn đó bao gồm tất tần tật âm thanh, hình ảnh dùng cho game, các object như: máy bay lục, máy bay xanh dương, thiên thách, bầu trời, vụ nổ... Các bạn tải về ở đây, sau đó tạo các thư mục lưu trữ, copy chúng vào như hình nhé.
+Bước thứ nhất là tạo Object. Để đỡ mất thời gian, mình mượn luôn bộ Assets của bạn đó bao gồm tất tần tật âm thanh, hình ảnh dùng cho game, các object như: máy bay lục, máy bay xanh dương, thiên thách, bầu trời, vụ nổ... Các bạn tải về [ở đây](https://www.youtube.com/redirect?v=yPFocS_l5pE&redir_token=z7zL9x9UEjy9II73sG86FxU0nQd8MTU4NTg5MzIyMkAxNTg1ODA2ODIy&event=video_description&q=http%3A%2F%2Fkhoapham.vn%2Fdownload%2FSourceCode_-Assets_SpaceShooter.zip), sau đó tạo các thư mục lưu trữ, copy chúng vào như hình nhé.
 
 <div align="center">
 
@@ -254,12 +254,10 @@ Thế là xong, bạn nhấp vào run, truyền giá trị speed và sửa lỗi
 ### Tài liệu học tập và cộng đồng lập trình game bằng Unity
 Engine Unity cực kỳ nổi tiếng nên tài liệu rất nhiều nhé, mình sẽ chia sẻ một số tài liệu tham khảo cho Unity 2D:
 
-**Tài liệu:**
-Bộ tài liệu lập trình Game Mobile Unity 2D tiếng Việt.
-
-Unity 2D game development.
-
-Unity 4.3 2D Tutorial: Getting Started.
+**Tài liệu:**  
+[Bộ tài liệu lập trình Game Mobile Unity 2D tiếng Việt](https://megacode.vn/files/view/bo-tai-lieu-lap-trinh-game-mobile-unity-2d-tieng-viet-cuc-hay-8069.html).  
+[Unity 2D game development](https://slimshare.com/file/58a2dcd78c862bcc128b4574).  
+[Unity 4.3 2D Tutorial: Getting Started](https://www.raywenderlich.com/2573-unity-4-3-2d-tutorial-getting-started).
 
 **Cộng đồng:**
 

@@ -202,10 +202,10 @@ Các bạn fresher thường lo lắng rằng tự học React native có khó k
 
 ### Các nguồn tài nguyên tham khảo
 Các tài liệu, giáo trình:
--	Bộ tài liệu lập trình với React native trọn bộ gồm 20 bài giảng kèm bài tập từ cơ bản đến nâng cao sẽ giúp các bạn nắm bắt được toàn bộ kiến thức về React Native thông qua các ứng dụng thực tiễn, tiết kiệm thời gian tìm kiếm.
+-	Bộ tài liệu lập trình với [React native trọn bộ](https://www.fshare.vn/folder/7L27JWN94GML?token=1585447332) gồm 20 bài giảng kèm bài tập từ cơ bản đến nâng cao sẽ giúp các bạn nắm bắt được toàn bộ kiến thức về React Native thông qua các ứng dụng thực tiễn, tiết kiệm thời gian tìm kiếm.
 Các khóa học:
--	Khóa học sưu tầm trên Tpi Khoa phpm. (pass giải nén mặc định: fshare.org)
--	Khóa học Coursera - Welcome to Front-End Web Development with React.
+-	[Khóa học sưu tầm trên Tpi Khoa phpm](https://drive.google.com/file/d/1u2KabAsIrGdsIqzt0mrcE6nX3svaTDVj/view). (pass giải nén mặc định: fshare.org)
+-	[Khóa học Coursera - Welcome to Front-End Web Development with React](https://www.coursera.org/lecture/front-end-react/welcome-to-front-end-web-development-with-react-zHA5u).
 Các forum của cộng đồng người dùng React Native: GitHub, stackoverflow, nativebase.io
 
 ### Lộ trình học phù hợp nhất
@@ -213,7 +213,7 @@ Nhìn chung các khóa học và tài liệu đều bao gồm những nội dung
 
 <div align="center">
 
-  (./Picture9.png) ![Picture 9]
+  ![Picture 9](./Picture9.png) 
   
 </div>
 

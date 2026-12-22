@@ -317,11 +317,11 @@ REVOKE SELECT, INSERT, UPDATE ON HR.EMPLOYEES TO HR_ADMIN;
 ### Tài liệu để học tập SQL
 Như đã nói, SQL là ngôn ngữ đơn giản nhất và phổ biến nhất để truy cập hệ quản trị cơ sở dữ liệu. Bạn có thể tìm thấy tài liệu hướng dẫn tự học, các guild, manual miễn phí từ nhiều nguồn khác nhau trên internet bằng Google. Một số tài liệu hữu ích chia sẻ đến bạn như sau:
 
-Giáo trình: Ebook Giáo trình SQL – Trần Nguyên Phong.
+Giáo trình: [Ebook Giáo trình SQL](https://cuongquach.com/ebook-giao-trinh-sql-tran-nguyen-phong-pdf.html) – Trần Nguyên Phong.
 
 Forum: https://vietjack.com/sql/;
 
-Sách: SQL Tutorial - SQL structured query language, Matering SQL Server.
+Sách: [SQL Tutorial - SQL structured query language](https://drive.google.com/file/d/0B1e2ltp8qw9Yb0ZhOEFjcTF1ZVU/view?usp=sharing), [Mastering SQL Server](https://drive.google.com/file/d/0B1e2ltp8qw9YclVFWjBBc2N2ZFk/view?usp=sharing).
 
 Website: http://www.tutorialspoint.com/sql/, http://www.mysqltutorial.org/.
 

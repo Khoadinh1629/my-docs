@@ -106,7 +106,7 @@ Việc lĩnh hội ngôn ngữ lập trình cũng đồng nghĩa với việc b�
 Xcode là bộ công cụ IDE duy nhất và đầy đủ giúp cho các developer có thể hoàn toàn an tâm vào việc học tập, tương tác cũng như phát triển các ứng dụng trên nền tảng iOS. Các nền tảng này bạn có thể tìm thấy theo hai hướng: tự sắm 1 chiếc máy tính chạy MAC OS hoặc cài đặt thông qua một phần mềm tạo môi trường ảo. Đa phần các fresher sẽ theo hướng thứ hai. Tuy nhiên, một lời khuyên chân thành là nếu bạn muốn trở thành một lập trình viên Swift hay lập trình viên Ios thực thụ thì bạn nên mua một chiếc máy tính Macbook, vì như thế bạn sẽ có tài khoản để đăng nhập và cập nhật tất cả các tính năng mới nhất của Xcode mà một người sử dụng “chui” sẽ bị giới hạn.
 
 ### Cài đặt Vmware (Dành cho người theo hướng thứ hai)
-	Nếu bạn vẫn trung thành với hướng thứ hai thì đây là phần dành cho bạn. Bạn nên cài máy ảo Vmware 8 hoặc 9 và nên lưu ý sử dụng Vmware cùng phiên bản (32 bit hoặc 64 bit) với Window. Sau khi cài máy ảo Vmware, bạn cài đặt môi trường làm việc Mac OS.  Đường link tải và hướng dẫn cài đặt bạn xem ở đây: 
+  Nếu bạn vẫn trung thành với hướng thứ hai thì đây là phần dành cho bạn. Bạn nên cài máy ảo Vmware 8 hoặc 9 và nên lưu ý sử dụng Vmware cùng phiên bản (32 bit hoặc 64 bit) với Window. Sau khi cài máy ảo Vmware, bạn cài đặt môi trường làm việc Mac OS.  Đường link tải và hướng dẫn cài đặt bạn xem ở đây: 
 
 https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0.
 

@@ -132,7 +132,7 @@ Hãy lựa chọn Azure DevOps Server nếu bạn muốn thu được những k�
 -	Dữ liệu của bạn chỉ thuộc trong mạng của bạn.
 -	Các yêu cầu tùy chỉnh theo dõi công việc của bạn được đáp ứng tốt hơn với mô hình quy trình XML On-premise – mô hình hỗ trợ sửa đổi các tệp với định dạng XML – so với các yêu cầu được cung cấp với mô hình quy trình Kế thừa (Inheritance).
 
-Hãy bắt đầu miễn phí bằng cách tải xuống Azure DevOps Server Express. Sau đó bạn hãy tải code lên để chia sẻ hoặc kiểm soát nguồn. Bắt đầu theo dõi công việc của bạn bằng Scrum, Kanban hoặc kết hợp với các phương pháp khác.
+Hãy bắt đầu miễn phí bằng cách tải xuống [Azure DevOps Server](https://go.microsoft.com/fwlink/?LinkId=2041269&clcid=0x409) Express. Sau đó bạn hãy tải code lên để chia sẻ hoặc kiểm soát nguồn. Bắt đầu theo dõi công việc của bạn bằng Scrum, Kanban hoặc kết hợp với các phương pháp khác.
 
 ## Azure developer là gì?
 Nói đơn giản, dễ hiểu thì những Developer xây dựng và phát triển ứng dụng, test và deploy chúng bằng cách sử dụng dịch vụ và những công cụ mạnh mẽ của Azure được gọi là những Azure developer.
@@ -150,14 +150,18 @@ Bạn cần có 1 vốn kiến thức về cloud và một số bộ kỹ năng 
 ### Trở thành nhà phát triển với chứng chỉ Azure Developer Associate
 
 	Thế, làm sao để bạn có được những kiến thức này? Kiến thức vô cùng rộng lớn và để biết mình nên đi đâu hay có “trôi lạc” giữa đại dương mênh mông đó không, mình sẽ chia sẻ cho bạn một lộ trình và hết lộ trình này là một bản chứng nhận, xác nhận bạn đã sẵn sàng để làm việc. Lộ trình đó là cuộc thi lấy chứng chỉ Azure Developer Associate.
+  
+<div align="center">
 
 ![Picture9.png](Picture9.png)
+
+</div
 
 Theo kinh nghiệm của chị Trần Thị Phương Thảo, một thí sinh đã thi đậu chứng chỉ Microsoft Certified Azure Developer Associate vào tháng 6 năm 2019 chia sẻ: Thời gian thi là 3 tiếng gồm tổng cộng 51 câu hỏi. Đầu tiên là 31 câu hỏi về những lý thuyết chung chung. Sau đó là 3,4 case studies. Mỗi case study gồm khoảng 4-6 câu hỏi để giải quyết tình huống cho bài toán đó. Kế hoạch luyện thi được chị chia thành 3 tuần với những nội dung như sau:
 
 - **Tuần 1:** Đọc tài liệu cơ bản trên trang của [Microsoft Learn (Azure Fundamentals)](https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/) và [Pluralsight (AZ-203)](https://www.pluralsight.com/paths/developing-solutions-for-microsoft-azure-az-203), khi xong mỗi chương có quiz để kiểm tra lại và có điểm cho mỗi phần đã hoàn thành.
-- **Tuần 2:** Xem video của khoá **AZ-203 Developing Solutions for Microsoft Azure Exam Prep** trên Udemy của Scott Duffy. Chị chia sẻ thấy ai thi môn này đều ôn cái này hết.
-- **Tuần 3:** Review lại kiến thức bằng cách vào Repo **Azure Study Groups AZ-203** trên trang GitHub của Jazzy Wagdaddy. Trong hoàn cảnh bể tài liệu rộng miên man, lung tung cả lên thì bài giảng ở đây là 1 công cụ tiện lợi với bạn.
+- **Tuần 2:** Xem video của khoá [**AZ-203 Developing Solutions for Microsoft Azure Exam Prep**](https://www.udemy.com/70532-azure/) trên Udemy của Scott Duffy. Chị chia sẻ thấy ai thi môn này đều ôn cái này hết.
+- **Tuần 3:** Review lại kiến thức bằng cách vào Repo [**Azure Study Groups AZ-203**](https://github.com/JazzyWagdaddy/AzureStudyGroups-AZ-203?files=1) trên trang GitHub của Jazzy Wagdaddy. Trong hoàn cảnh bể tài liệu rộng miên man, lung tung cả lên thì bài giảng ở đây là 1 công cụ tiện lợi với bạn.
 
 Chỉ 3 tuần luyện tập chăm chỉ là chị đã thi đậu rồi đấy. Về phần bạn, bạn sẽ trở thành một Azure Developer kế tiếp chứ?
 
