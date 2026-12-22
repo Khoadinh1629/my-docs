@@ -4,9 +4,9 @@ Welcome to my **Docs-as-Code** technical documentation portal, built with **Docu
 
 ## What Is Inside This Repository?
 
-1. **Bilingual REST API Integration Guides (English & Vietnamese):**
-   * **[5G & AI GPU Cloud API Guide](./docs/gpu-api.md)** — Complete API guide with JSON payloads, Bearer token authentication warnings, annotated ShareX UI screenshots, and runnable `cURL` & Python (`requests`) snippets.
-   * **[User Login API Guide](./docs/login-guide.md)** — Quick-start authentication reference.
+1. **Sample Bilingual REST API Guides (Mock Endpoints — Portfolio Samples):**
+   * **[5G & AI GPU Cloud API Guide](./docs/gpu-api.md)** — Sample mock-endpoint guide demonstrating JSON payloads, Bearer token warnings, and runnable `cURL` & Python (`requests`) snippets.
+   * **[User Login API Guide](./docs/login-guide.md)** — Sample authentication reference with `200 OK` / `401` JSON responses and `cURL` usage.
    * *Companion Live OpenAPI 3.0 / Swagger UI Demo:* **[View Live Swagger UI](https://khoadinh1629.github.io/-technical-writing-portfolio/)**
 
 2. **12 Vietnamese Developer Guides (IT NAVI Archive — Migrated to Docs-as-Code):**
