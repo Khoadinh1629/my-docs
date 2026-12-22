@@ -4,11 +4,13 @@ sidebar_position: 3
 
 # 5G & AI GPU Cloud API (Tài liệu API)
 
+:::note[Portfolio Sample]
+This page is a **sample API integration guide** using a mock endpoint (`api.example.com`) to demonstrate **Docs-as-Code** authoring in Docusaurus, REST API documentation, JSON payloads, and runnable `cURL` / Python (`requests`) examples.  
+*(Đây là tài liệu API mẫu sử dụng endpoint giả lập để minh họa kỹ năng viết tài liệu kỹ thuật và quy trình Docs-as-Code trên Docusaurus).*
+:::
+
 Use this endpoint to rent an NVIDIA A100 GPU instance for Deep Learning training.
 (Sử dụng endpoint này để khởi tạo máy chủ GPU NVIDIA A100 huấn luyện mô hình Deep Learning).
-
-## Dashboard Preview
-![GPU Dashboard Preview](./gpu-screen.png)
 
 ## Endpoint
 `POST https://api.example.com/v1/gpu-instances`
