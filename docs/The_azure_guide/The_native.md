@@ -155,7 +155,7 @@ Bạn cần có 1 vốn kiến thức về cloud và một số bộ kỹ năng 
 
 ![Picture9.png](Picture9.png)
 
-</div
+</div>
 
 Theo kinh nghiệm của chị Trần Thị Phương Thảo, một thí sinh đã thi đậu chứng chỉ Microsoft Certified Azure Developer Associate vào tháng 6 năm 2019 chia sẻ: Thời gian thi là 3 tiếng gồm tổng cộng 51 câu hỏi. Đầu tiên là 31 câu hỏi về những lý thuyết chung chung. Sau đó là 3,4 case studies. Mỗi case study gồm khoảng 4-6 câu hỏi để giải quyết tình huống cho bài toán đó. Kế hoạch luyện thi được chị chia thành 3 tuần với những nội dung như sau:
 
