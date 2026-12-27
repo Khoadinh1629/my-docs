@@ -1,4 +1,5 @@
 import re
+import time
 import requests
 import numpy as np
 import streamlit as st
@@ -8,7 +9,7 @@ from pathlib import Path
 
 st.set_page_config(page_title="Ask Khoa's 5G & AI Research", page_icon="🤖")
 st.title("🤖 Ask Khoa's 5G & AI Research (RAG)")
-st.caption("Bilingual (EN/VI) RAG assistant grounded strictly in Dinh Nguyen Dang Khoa's 8 peer-reviewed papers.")
+st.caption("Bilingual (EN/VI) RAG assistant grounded in Khoa's 8 peer-reviewed papers, 12 IT NAVI developer guides, and REST API docs.")
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
@@ -88,6 +89,9 @@ if prompt := st.chat_input("Ask in English or Vietnamese (e.g., What algorithm d
                             "Technical Author & AI/5G Researcher collaborating with VSB-TUO Czech Republic; former QA at TMA Solutions "
                             "and Technical Content Writer at IT NAVI; author of 8 peer-reviewed international papers in PLOS One, MDPI, IEEE, and Springer). "
                             "The Context is written in first person ('I', 'our') by Khoa. "
+
+                            "You can also answer questions about Khoa's 12 Vietnamese IT NAVI developer guides (Azure, SQL, .NET Core, MVC, React Native, AJAX, jQuery, CSS, Android, iOS, SharePoint, Unity) and API guides (gpu-api.md, login-guide.md). Mention the source file name when helpful. "
+                            
                             "ONLY reply with a brief greeting if the user's message is purely a greeting (e.g., 'hi', 'hello') with NO question. "
                             "If the user asks about Khoa or his work, always answer concisely using the profile above and the Context. "
                             "STRICTLY reply in English if the Question is in English, and in Vietnamese if the Question is in Vietnamese. "
