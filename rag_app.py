@@ -4,6 +4,7 @@ import numpy as np
 import streamlit as st
 from google import genai
 from google.genai import types
+from pathlib import Path
 
 st.set_page_config(page_title="Ask Khoa's 5G & AI Research", page_icon="🤖")
 st.title("🤖 Ask Khoa's 5G & AI Research (RAG)")
