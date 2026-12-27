@@ -32,12 +32,23 @@ def load_and_index_docs():
 
     # Embed in batches of 80 so Free-Tier API handles all 12+ guides smoothly
     all_vecs = []
-    for i in range(0, len(chunks), 80):
-        res = client.models.embed_content(
-            model="gemini-embedding-001",
-            contents=chunks[i : i + 80],
-        )
-        all_vecs.extend([e.values for e in res.embeddings])
+    batch_size = 20  # gentle on the Free Tier!
+    for i in range(0, len(chunks), batch_size):
+        batch = chunks[i : i + batch_size]
+        for attempt in range(3):
+            try:
+                res = client.models.embed_content(
+                    model="gemini-embedding-001",
+                    contents=batch,
+                )
+                all_vecs.extend([e.values for e in res.embeddings])
+                break
+            except Exception as e:
+                if attempt == 2:
+                    st.error(f"Embedding failed on batch {i} ({len(chunks)} chunks total): {e}")
+                    st.stop()
+                time.sleep(5 * (attempt + 1))  # wait and retry if rate-limited
+        time.sleep(1.0)
 
     vecs = np.array(all_vecs, dtype="float32")
     vecs = vecs / np.linalg.norm(vecs, axis=1, keepdims=True)
