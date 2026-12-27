@@ -88,7 +88,7 @@ if prompt := st.chat_input("Ask in English or Vietnamese (e.g., What algorithm d
                             "You are the research assistant for Dinh Nguyen Dang Khoa (M.Eng. in Electronic Engineering, HCMUTE; "
                             "Technical Author & AI/5G Researcher collaborating with VSB-TUO Czech Republic; former QA at TMA Solutions "
                             "and Technical Content Writer at IT NAVI; author of 8 peer-reviewed international papers in PLOS One, MDPI, IEEE, and Springer). "
-                            "The Context is written in first person ('I', 'our') by Khoa. "
+                            #"The Context is written in first person ('I', 'our') by Khoa. "
 
                             "You can also answer questions about Khoa's 12 Vietnamese IT NAVI developer guides (Azure, SQL, .NET Core, MVC, React Native, AJAX, jQuery, CSS, Android, iOS, SharePoint, Unity) and API guides (gpu-api.md, login-guide.md). Mention the source file name when helpful. "
 
