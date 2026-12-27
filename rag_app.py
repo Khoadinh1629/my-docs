@@ -13,21 +13,33 @@ client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 @st.cache_resource
 def load_and_index_docs():
-    url = "https://raw.githubusercontent.com/Khoadinh1629/my-docs/main/docs/main_research_summary/Research_summary_1.md"
-    r = requests.get(url, timeout=15)
-    r.raise_for_status()
-    clean = re.sub(r"<.*?>|!\[.*?\]\(.*?\)", "", r.text)
+    chunks = []
+    # Read every .md/.mdx inside docs/ directly from disk (skip default Docusaurus tutorials)
+    for path in sorted(Path("docs").rglob("*.md*")):
+        if "tutorial-" in str(path) or path.name == "intro.mdx":
+            continue
+        raw = path.read_text(encoding="utf-8", errors="ignore")
+        clean = re.sub(r"<.*?>|!\[.*?\]\(.*?\)", "", raw)
+        source = f"{path.parent.name}/{path.name}"
 
-    chunks, start = [], 0
-    while start < len(clean):
-        c = clean[start : start + 700].strip()
-        if len(c) > 80:
-            chunks.append(c)
-        start += 580  # 120-char overlap
+        start = 0
+        while start < len(clean):
+            c = clean[start : start + 1200].strip()
+            if len(c) > 100:
+                chunks.append(f"[Source: {source}]\n{c}")
+            start += 1000  # 200-char overlap
 
-    res = client.models.embed_content(model="gemini-embedding-001", contents=chunks)
-    vecs = np.array([e.values for e in res.embeddings], dtype="float32")
-    vecs = vecs / np.linalg.norm(vecs, axis=1, keepdims=True)  # L2 normalize for cosine similarity
+    # Embed in batches of 80 so Free-Tier API handles all 12+ guides smoothly
+    all_vecs = []
+    for i in range(0, len(chunks), 80):
+        res = client.models.embed_content(
+            model="gemini-embedding-001",
+            contents=chunks[i : i + 80],
+        )
+        all_vecs.extend([e.values for e in res.embeddings])
+
+    vecs = np.array(all_vecs, dtype="float32")
+    vecs = vecs / np.linalg.norm(vecs, axis=1, keepdims=True)
     return chunks, vecs
 
 chunks, chunk_vecs = load_and_index_docs()
