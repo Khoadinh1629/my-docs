@@ -45,31 +45,34 @@ if prompt := st.chat_input("Ask in English or Vietnamese (e.g., What algorithm d
         st.markdown(prompt)
 
     with st.chat_message("assistant"):
-        try:
-            q_res = client.models.embed_content(model="gemini-embedding-001", contents=prompt)
-            q_vec = np.array(q_res.embeddings[0].values, dtype="float32")
-            q_vec = q_vec / np.linalg.norm(q_vec)
+        with st.spinner("Searching Khoa's papers & thinking..."):
+            try:
+                q_res = client.models.embed_content(model="gemini-embedding-001", contents=prompt)
+                q_vec = np.array(q_res.embeddings[0].values, dtype="float32")
+                q_vec = q_vec / np.linalg.norm(q_vec)
 
-            scores = chunk_vecs @ q_vec  # Exact Cosine Similarity!
-            top_idx = np.argsort(scores)[-8:][::-1]
-            context = "\n\n---\n\n".join([chunks[i] for i in top_idx])
+                scores = chunk_vecs @ q_vec
+                top_idx = np.argsort(scores)[-8:][::-1]
+                context = "\n\n---\n\n".join([chunks[i] for i in top_idx])
 
-            ans = client.models.generate_content(
-                model="gemini-3.8-flash",
-                contents=f"Context:\n{context}\n\nQuestion: {prompt}",
-                config=types.GenerateContentConfig(
-                    system_instruction=(
-                        "You are Khoa's research assistant. The Context is written in first person ('I', 'our') "
-                        "by Dinh Nguyen Dang Khoa. Answer concisely using ONLY the Context. "
-                        "STRICTLY reply in English if the Question is in English, and in Vietnamese if the Question is in Vietnamese. "
-                        "If the answer is not in the Context, say you don't know."
+                ans = client.models.generate_content(
+                    model="gemini-3.5-flash-lite",  # super fast & Free Tier!
+                    contents=f"Context:\n{context}\n\nQuestion: {prompt}",
+                    config=types.GenerateContentConfig(
+                        system_instruction=(
+                            "You are Khoa's research assistant. The Context is written in first person ('I', 'our') "
+                            "by Dinh Nguyen Dang Khoa. For simple greetings (hi/hello), greet the user briefly and invite them "
+                            "to ask about Khoa's 8 papers. Otherwise, answer concisely using ONLY the Context. "
+                            "STRICTLY reply in English if the Question is in English, and in Vietnamese if the Question is in Vietnamese. "
+                            "If the answer is not in the Context, say you don't know."
+                        ),
+                        temperature=0.1,
+                        thinking_config=types.ThinkingConfig(thinking_level="LOW"),
                     ),
-                    temperature=0.1,
-                ),
-            )
-            reply = ans.text
-        except Exception:
-            reply = "The free Gemini API quota is momentarily busy — please try again in a few seconds!"
+                )
+                reply = ans.text or f"(Empty response — finish_reason: {ans.candidates[0].finish_reason if ans.candidates else 'none'})"
+            except Exception as e:
+                reply = f"Error: {e}"
 
         st.markdown(reply)
         st.session_state.messages.append({"role": "assistant", "content": reply})
