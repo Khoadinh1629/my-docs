@@ -26,10 +26,10 @@ def load_and_index_docs():
 
         start = 0
         while start < len(clean):
-            c = clean[start : start + 1200].strip()
+            c = clean[start : start + 3000].strip()  # larger chunks = fewer than 100 total!
             if len(c) > 100:
                 chunks.append(f"[Source: {source}]\n{c}")
-            start += 1000  # 200-char overlap
+            start += 2700  # 300-char overlap
 
     # Embed in batches of 80 so Free-Tier API handles all 12+ guides smoothly
     all_vecs = []
@@ -91,7 +91,7 @@ if prompt := st.chat_input("Ask in English or Vietnamese (e.g., What algorithm d
                             "The Context is written in first person ('I', 'our') by Khoa. "
 
                             "You can also answer questions about Khoa's 12 Vietnamese IT NAVI developer guides (Azure, SQL, .NET Core, MVC, React Native, AJAX, jQuery, CSS, Android, iOS, SharePoint, Unity) and API guides (gpu-api.md, login-guide.md). Mention the source file name when helpful. "
-                            
+
                             "ONLY reply with a brief greeting if the user's message is purely a greeting (e.g., 'hi', 'hello') with NO question. "
                             "If the user asks about Khoa or his work, always answer concisely using the profile above and the Context. "
                             "STRICTLY reply in English if the Question is in English, and in Vietnamese if the Question is in Vietnamese. "
