@@ -55,7 +55,7 @@ if prompt := st.chat_input("Ask in English or Vietnamese (e.g., What algorithm d
             context = "\n\n---\n\n".join([chunks[i] for i in top_idx])
 
             ans = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.8-flash",
                 contents=f"Context:\n{context}\n\nQuestion: {prompt}",
                 config=types.GenerateContentConfig(
                     system_instruction=(
