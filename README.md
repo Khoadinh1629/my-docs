@@ -2,6 +2,8 @@
 
 Welcome to my **Docs-as-Code** technical documentation portal, built with **Docusaurus (Markdown/MDX)** and managed through **Git & GitHub** workflows (branching, commits, and Pull Requests).
 
+*Note: Too hurry to take a look at all my work? 🤖 **Try Gem - My Live Bilingual RAG Research Chatbot:** **[HERE](https://khoa-research-rag.streamlit.app)** *(Powered by Gemini Embeddings + Cosine Similarity + Gemini 3.5 Flash-Lite, deployed on Streamlit Cloud)*. He is my assistant. You can ask him for information about my 5G and AI Research Paper, as well as my IT NAVI's past work, in Vietnamese or English, as you prefer.
+
 ## What Is Inside This Repository?
 
 1. **Sample Bilingual REST API Guides (Mock Endpoints — Portfolio Samples):**
